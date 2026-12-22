@@ -1,0 +1,100 @@
+﻿type	xiru_original	unt_ipa	pinyin	note	examples
+initial	p	p	b		八 baq、白 béq、報 bau、奔 buen
+initial	p͑	pʰ	p		破 po、漂 piau、平 ping
+initial	t	t	d		東 dung、大 da、多 do、當 dang、刀 dau
+initial	t͑	tʰ	t		通 tung、天 tién、土 tu、抬 tai、堂 tang、湍 tuon
+initial	k	k	g		古 gu、襟 gin、更 geng、國 guéq、江 giang、光 guang
+initial	k͑	kʰ	k		空 kung、開 kai、客 kéq、去 kyu、群 kyun、口 keu
+initial	m	m	m		謀 meu、名 ming、廟 miau、夢 mung、木 muq
+initial	n	n	n		難 nan、年 nién、念 nién
+initial	g	ŋ	ng		甌 ngeu、恩 ngen、危 nguei
+initial	c̹	ts	z		自/紫 zy、在 zai、走 zeu、坐 zo、作 zoq、盡 zin
+initial	c̹͑	tsʰ	c		秦 cin、千 cién、清 cing、次 cy、存 cun、愁 ceu
+initial	ch	tʂ	zh		中 zhung、州 zheu、主 zhû、竹 zhuq、正 zhîng、磚 zhuén
+initial	c͑h	tʂʰ	ch		長 chang、川 chuén、齒 chî、出 chûq、陳 chîn、成 chîng、唇 chûn
+initial	f	f	f		方 fang、浮 feu、扶 fu、風 fung、非 fi、肥 fi、費 fi
+initial	s	s	s		西 si、三 san、掃 sau、索 soq、心 sin、肅 suq
+initial	x	ʂ	sh		書 shû、誰 shui、少 shau、山 shan、身 shîn、十 sheq
+initial	h	x	h		喉 heu、下 hia、賢 hién、休 hieu、回 huei、懷 huai、火 huo、懸 hyuén
+initial	l	l	l		流 lieu、龍 lung、蘭 lan、落 loq、立 liq、連 lién
+initial	v	ʋ	v		微 vi、無 vu、文/問 vuen、望 vang
+initial	j	ɻ	r		人 rîn、如 rû、入/日 req、熱 réq、然 rén、肉 ruq
+initial	Ø	∅	零聲母 y-/w-/∅		依 yi、延 yén、欲/玉 yiuq、月 yuéq、圓 yuén、雲 yun、二 yl、為 wei、斡 woq、勇 yung
+final	`a`	a	a		大 da
+final	`ai`	aj	ai		再 zai、開 kai、抬 tai
+final	`an`	an	an		三 san、山 shan、蘭 lan、難 nan
+final	`ao`	aw	au		報 bau、刀 dau、考 kau、掃 sau、少 shau
+final	`am`	aŋ	ang		當 dang、常 chang、方 fang、望 vang、堂 tang
+final	`i`	i	i（零聲母 yi）		西 si、幾 gi、旗 ki、微 vi；依 yi；非/肥/費 fi
+final	`in`	in	in（零聲母 yin）		秦 cin、心 sin、今 gin、盡 zin、鱗 lin；吟 yin
+final	`im`	iŋ	ing（零聲母 ying）		情 cing、清 cing、名/明 ming、平 ping、旌 zing；盈 ying
+final	`ia`	ja	ia（零聲母 ya）		下 hia、架 gia
+final	`iai`	jaj	iai（零聲母 yai）		皆 giai
+final	`iao` (`eao` after l)	jaw	iau（零聲母 yau）		蕭 siau、漂 piau、孝 hiau、廟/渺 miau、眺 tiau；腰/遙 yau；聊 liau
+final	`iam` (`eam` after l)	jaŋ	iang（零聲母 yang）		江 giang、相 siang；仰 yang；良 liang
+final	`ieu`	jəw	ieu（零聲母 yeu）		流/留 lieu、求 kieu、救 gieu、休/朽 hieu、囚 cieu、岫 sieu；悠 yeu
+final	`ie` (open syllable)	jɛ	ié（零聲母 yé）		夜 yé、野 yé；些 sié
+final	`ien`	jɛn	ién（零聲母 yén）		堅/見 gién、天 tién、年 nién、千 cién、連 lién、面 mién、賢 hién；延/言/顏/眼 yén
+final	`ium`	juŋ	iung（零聲母 yung）		窮/傾 kiung；勇/擁 yung
+final	`u`	u	u（零聲母 wu）		古 gu、扶 fu、無 vu、土 tu、路 lu；烏 wu
+final	`ui` / `uei` / `oei`	uj~wəj	ui／uei（零聲母 wei）		水 shui、眉 mui；歸 guei、回 huei、危 nguei、悲 buei；為 wei
+final	`un` / `uen` / `en` (after v) / `oen` (after h)	un~wən	un／uen（零聲母 wen）		存 cun、敦 dun；奔 buen、文/問 vuen、昆/困 kuen、分 fuen、門 muen；溫 wen
+final	`um`	uŋ	ung		東 dung、通 tung、中 zhung、風 fung、夢 mung、龍/隴 lung
+final	`uai` / `oai` (source initials h, x)	waj	uai（零聲母 wai）		懷 huai；乖 guai、快 kuai、外 wai
+final	`uam` / `oam`	waŋ	uang（零聲母 wang）		光 guang；汪/王 wang
+final	`ua` / `oa`	wa	ua（零聲母 wa）		花/華/化 hua、耍 shua、蛙 wa、瓜 gua、誇 kua、瓦 wa、寡 gua、卦/掛 gua、髽/撾 zhua
+final	`uan` / `oan`	wan	uan（零聲母 wan）		還/環/緩/患 huan、關/慣 guan、頑/彎/灣/碗/腕 wan
+final	`uem`	wəŋ	ueng（零聲母 weng）		肱 gueng、鞃 kueng、礦 gueng
+final	`uo`	wɔ	uo（零聲母 wo）		火 huo、過 guo；渦 wo
+final	`uon`	wɔn	uon（零聲母 won）		官/觀 guon、亂 luon、湍 tuon；剜 won
+final	`uen` (retroflex) / `oan` (after ʂ)	wɛn	uén（零聲母 wén）		川 chuén、磚/轉 zhuén；栓 shuén
+final	`iụ`	y	yu		懼 gyu、去 kyu、漁/與/譽/雨 yu
+final	`iun`	yn	yun（gyun／kyun／yun）		君 gyun、群 kyun、雲/運 yun
+final	`o`	ɔ	o		多 do、破 po、坐 zo
+final	`en` (non-retroflex)	ən	en		恩 ngen、根 gen、森 sen
+final	`eu`	əw	eu		喉/後 heu、浮 feu、州 zheu、走/奏 zeu、愁 ceu、口 keu、樓 leu、謀/戊/眸/畝 meu、壽/守/收/首 sheu、甌 ngeu
+final	`em`	əŋ	eng		更 geng、爭 zheng、行 heng
+final	`e` (open syllable, retroflex)	ɛ	é		者 zhé；遮/車/奢 zhé/ché/shé
+final	`en` / `ien` (retroflex)	ɛn	én		纏 chén、然 rén
+final	`iue` (open syllable)	ɥɛ	yué		靴 hyué、瘸 kyué
+final	`iuen`	ɥɛn	yuén		懸 hyuén、眷 gyuén、戀 lyuén、旋 syuén、圓/願 yuén
+final	`i` (retroflex)	ɨ	î		智/芝 zhî、齒 chî、時/詩 shî
+final	`in` (retroflex)	ɪn	în		陳 chîn、振 zhîn、身/神/森 shîn、人 rîn
+final	`im` (retroflex)	ɪŋ	îng		正 zhîng、成/盛 chîng、盛 shîng
+final	`u̇`	ɯ	y		自/紫 zy、次 cy、事 sy
+final	`ul`	ɯ˞	yl		二 yl
+final	`ụ` (retroflex)	ʉ	û		主/燭 zhû、書 shû、如 rû
+final	`un` (retroflex)	ʊn	ûn		唇 chûn
+final	`a` (entering)	aʔ	aq		八 baq、伐 faq、鍤 chaq
+final	`e` (entering)	ɛʔ	éq		白/百 béq、客 kéq、熱 réq、涉 shéq
+final	`ia` (entering)	jaʔ	iaq（零聲母 yaq）		軋 yaq；甲 giaq
+final	`ie` (entering)	jɛʔ	iéq（零聲母 yéq）		節/接 ziéq、切 ciéq、別 biéq、鐵 tiéq、列 liéq、滅 miéq；葉/咽/噎 yéq
+final	`io` (entering)	jɔʔ	ioq（零聲母 yoq）		嶽 yoq；虐 nioq、削 sioq
+final	`iȯ` (entering)	jʊʔ	iuq（零聲母 yiuq，唯一例外）		欲/玉 yiuq；曲 kiuq
+final	`ue` (entering) / `uȯ` (after k) / `oe` (after h)	wɛʔ	uéq（零聲母 wéq）		國 guéq；說/拙 shuéq；惑/獲 huéq
+final	`uo` (entering)	wɔʔ	uoq（零聲母 woq）		斡 woq；活 huoq、郭 guoq
+final	`o` (entering)	ɔʔ	oq		作 zoq、落 loq、索 soq、鶴/闔 hoq、濯 zhoq
+final	`ė` (entering, retroflex)	əʔ	eq		日/入 req、十 sheq
+final	`iue` (entering)	ɥɛʔ	yuéq		月 yuéq、決 gyuéq、血 hyuéq
+final	`iė` (entering, non-retroflex)	ɪʔ	iq（零聲母 yiq）		急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq
+final	`iụ` (entering)	ʏʔ	yuq		恤 syuq
+final	`ụ` (entering, retroflex)	ɵʔ	ûq		出 chûq；「入」又音 rûq
+final	`ȯ` (entering) / `uȯ` (after Ø) / `u` (after ts, tsʰ)	ʊʔ	uq（零聲母 wuq）		不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq
+final	`oe` (after f/v) / `u̇` (after s) / `u` (after ts, tsʰ)	ʊʔ~wəʔ	uq／ueq		卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq
+final	`ua` (entering) / `oa` (after h, x)	waʔ	uaq（零聲母 waq）		刷 shuaq、滑 huaq、刮 guaq
+tone	¯（ā）	44	1	陰平（清平）	西 si1
+tone	ˆ（â）	21	2	陽平（濁平）	秦 cin2
+tone	ˋ（à）	53	3	上聲	古 gu3
+tone	´（á）	35	4	去聲	大 da4
+tone	˘（ă）	23	5	入聲	八 baq5
+phoneme-initials	b p m f v	p pʰ m f ʋ	b p m f v		巴 b、葩 p、麻 m、法 f、物 v
+phoneme-initials	d t n l	t tʰ n l	d t n l		德 d、忒 t、訥 n、勒 l
+phoneme-initials	g k ng h	k kʰ ŋ x	g k ng h		格 g、克 k、額 ng、黑 h
+phoneme-initials	z c s	ts tsʰ s	z c s		則 z、測 c、色 s
+phoneme-initials	zh ch sh r	tʂ tʂʰ ʂ ɻ	zh ch sh r		者 zh、撦 ch、石 sh、日 r
+phoneme-medial	y / w	j~ɥ / w	y / w		零聲母記號：夜 yé [j]、月 yuéq [ɥ]、為 wei [w]
+phoneme-medial	i / u / yu	j / w / y~ɥ	i / u / yu		家 gia、光 guang、居 gyu
+phoneme-rhyme	a / o / e / é	a / ɔ / ə / ɛ	a / o / e / é		大 da、多 do、恩 ngen、者 zhé
+phoneme-rhyme	i / î / u / û	i~ɪ / ɨ~ɪ / u~ʊ / ʉ~ɵ~ʊ	i / î / u / û		西 si、智 zhî、古 gu、主 zhû、出 chûq
+phoneme-rhyme	y / yl / yu	ɯ / ɯ˞ / y	y / yl / yu		自 zy、二 yl、漁 yu
+phoneme-coda	q / n / ng	ʔ / n / ŋ	q / n / ng		八 baq、三 san、東 dung
