@@ -1,5 +1,7 @@
 [中文](README.md) ｜ **English** ｜ [日本語](README.ja.md)
 
+> **Xiru Ermuzi series**: **Pinyin Scheme siqyin-pinyin-xiruermuzi** ｜ [Character Lookup xiruermuzi-ziyin](https://github.com/SiqYin/xiruermuzi-ziyin) ｜ [Late-Ming Chinese Pinyin Input Method mingmohanyu-shurufa](https://github.com/SiqYin/mingmohanyu-shurufa)
+
 # Xiru Ermuzi Pinyin Scheme
 
 **siqyin-pinyin-xiruermuzi**

@@ -1,5 +1,7 @@
 [中文](README.md) ｜ [English](README.en.md) ｜ **日本語**
 
+> **西儒耳目資シリーズ**：**拼音方案 siqyin-pinyin-xiruermuzi** ｜ [字音検索 xiruermuzi-ziyin](https://github.com/SiqYin/xiruermuzi-ziyin) ｜ [明末漢語拼音入力方式 mingmohanyu-shurufa](https://github.com/SiqYin/mingmohanyu-shurufa)
+
 # 西儒耳目資拼音方案
 
 **siqyin-pinyin-xiruermuzi**
