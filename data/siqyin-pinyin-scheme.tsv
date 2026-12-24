@@ -37,7 +37,7 @@ final	`ie` (open syllable)	jɛ	ié（零聲母 yé）		夜 yé、野 yé；些 s
 final	`ien`	jɛn	ién（零聲母 yén）		堅/見 gién、天 tién、年 nién、千 cién、連 lién、面 mién、賢 hién；延/言/顏/眼 yén
 final	`ium`	juŋ	iung（零聲母 yung）		窮/傾 kiung；勇/擁 yung
 final	`u`	u	u（零聲母 wu）		古 gu、扶 fu、無 vu、土 tu、路 lu；烏 wu
-final	`ui` / `uei` / `oei`	uj~wəj	ui／uei（零聲母 wei）		水 shui、眉 mui；歸 guei、回 huei、危 nguei、悲 buei；為 wei
+final	`ui` / `uei` / `oei`	uj~wəj	ui／uei（零聲母 wei）		水 shui、眉 mui；歸 guei、回 huei、危 nguei；為 wei
 final	`un` / `uen` / `en` (after v) / `oen` (after h)	un~wən	un／uen（零聲母 wen）		存 cun、敦 dun；奔 buen、文/問 vuen、昆/困 kuen、分 fuen、門 muen；溫 wen
 final	`um`	uŋ	ung		東 dung、通 tung、中 zhung、風 fung、夢 mung、龍/隴 lung
 final	`uai` / `oai` (source initials h, x)	waj	uai（零聲母 wai）		懷 huai；乖 guai、快 kuai、外 wai
@@ -47,24 +47,24 @@ final	`uan` / `oan`	wan	uan（零聲母 wan）		還/環/緩/患 huan、關/慣 g
 final	`uem`	wəŋ	ueng（零聲母 weng）		肱 gueng、鞃 kueng、礦 gueng
 final	`uo`	wɔ	uo（零聲母 wo）		火 huo、過 guo；渦 wo
 final	`uon`	wɔn	uon（零聲母 won）		官/觀 guon、亂 luon、湍 tuon；剜 won
-final	`uen` (retroflex) / `oan` (after ʂ)	wɛn	uén（零聲母 wén）		川 chuén、磚/轉 zhuén；栓 shuén
+final	`uen` (after ch, c͑h, x, j) / `oan` (after x)	wɛn	uén（零聲母 wén）		川 chuén、磚/轉 zhuén；栓 shuén
 final	`iụ`	y	yu		懼 gyu、去 kyu、漁/與/譽/雨 yu
 final	`iun`	yn	yun（gyun／kyun／yun）		君 gyun、群 kyun、雲/運 yun
 final	`o`	ɔ	o		多 do、破 po、坐 zo
-final	`en` (non-retroflex)	ən	en		恩 ngen、根 gen、森 sen
+final	`en` (not after ch, c͑h, x, j, v)	ən	en		恩 ngen、根 gen、森 sen
 final	`eu`	əw	eu		喉/後 heu、浮 feu、州 zheu、走/奏 zeu、愁 ceu、口 keu、樓 leu、謀/戊/眸/畝 meu、壽/守/收/首 sheu、甌 ngeu
 final	`em`	əŋ	eng		更 geng、爭 zheng、行 heng
-final	`e` (open syllable, retroflex)	ɛ	é		者 zhé；遮/車/奢 zhé/ché/shé
-final	`en` / `ien` (retroflex)	ɛn	én		纏 chén、然 rén
+final	`e` (open syllable; after ch, c͑h, x, j)	ɛ	é		者 zhé；遮/車/奢 zhé/ché/shé
+final	`en` / `ien` (after ch, c͑h, x, j)	ɛn	én		纏 chén、然 rén
 final	`iue` (open syllable)	ɥɛ	yué		靴 hyué、瘸 kyué
 final	`iuen`	ɥɛn	yuén		懸 hyuén、眷 gyuén、戀 lyuén、旋 syuén、圓/願 yuén
-final	`i` (retroflex)	ɨ	î		智/芝 zhî、齒 chî、時/詩 shî
-final	`in` (retroflex)	ɪn	în		陳 chîn、振 zhîn、身/神/森 shîn、人 rîn
-final	`im` (retroflex)	ɪŋ	îng		正 zhîng、成/盛 chîng、盛 shîng
+final	`i` (after ch, c͑h, x, j)	ɨ	î		智/芝 zhî、齒 chî、時/詩 shî
+final	`in` (after ch, c͑h, x, j)	ɨn	în		陳 chîn、振 zhîn、身/神/森 shîn、人 rîn
+final	`im` (after ch, c͑h, x, j)	ɨŋ	îng		正 zhîng、成/盛 chîng、盛 shîng
 final	`u̇`	ɯ	y		自/紫 zy、次 cy、事 sy
 final	`ul`	ɯ˞	yl		二 yl
-final	`ụ` (retroflex)	ʉ	û		主/燭 zhû、書 shû、如 rû
-final	`un` (retroflex)	ʊn	ûn		唇 chûn
+final	`ụ` (after ch, c͑h, x, j)	ʉ	û		主/燭 zhû、書 shû、如 rû
+final	`un` (after ch, c͑h, x, j)	ʊn	ûn		唇 chûn
 final	`a` (entering)	aʔ	aq		八 baq、伐 faq、鍤 chaq
 final	`e` (entering)	ɛʔ	éq		白/百 béq、客 kéq、熱 réq、涉 shéq
 final	`ia` (entering)	jaʔ	iaq（零聲母 yaq）		軋 yaq；甲 giaq
@@ -74,13 +74,13 @@ final	`iȯ` (entering)	jʊʔ	iuq（零聲母 yiuq，唯一例外）		欲/玉 yi
 final	`ue` (entering) / `uȯ` (after k) / `oe` (after h)	wɛʔ	uéq（零聲母 wéq）		國 guéq；說/拙 shuéq；惑/獲 huéq
 final	`uo` (entering)	wɔʔ	uoq（零聲母 woq）		斡 woq；活 huoq、郭 guoq
 final	`o` (entering)	ɔʔ	oq		作 zoq、落 loq、索 soq、鶴/闔 hoq、濯 zhoq
-final	`ė` (entering, retroflex)	əʔ	eq		日/入 req、十 sheq
+final	`ė` (entering; after ch, c͑h, x, j)	əʔ	eq		日/入 req、十 sheq
 final	`iue` (entering)	ɥɛʔ	yuéq		月 yuéq、決 gyuéq、血 hyuéq
-final	`iė` (entering, non-retroflex)	ɪʔ	iq（零聲母 yiq）		急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq
+final	`iė` (entering; after other initials)	ɪʔ	iq（零聲母 yiq）		急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq
 final	`iụ` (entering)	ʏʔ	yuq		恤 syuq
-final	`ụ` (entering, retroflex)	ɵʔ	ûq		出 chûq；「入」又音 rûq
-final	`ȯ` (entering) / `uȯ` (after Ø) / `u` (after ts, tsʰ)	ʊʔ	uq（零聲母 wuq）		不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq
-final	`oe` (after f/v) / `u̇` (after s) / `u` (after ts, tsʰ)	ʊʔ~wəʔ	uq／ueq		卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq
+final	`ụ` (entering; after ch, c͑h, x, j)	ɵʔ	ûq		出 chûq；「入」又音 rûq
+final	`ȯ` (entering) / `uȯ` (zero initial) / `u` (after c̹, c̹͑)	ʊʔ	uq（零聲母 wuq）		不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq
+final	`oe` (after f, v) / `u̇` (after s) / `u` (after c̹, c̹͑)	ʊʔ~wəʔ	uq／ueq		卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq
 final	`ua` (entering) / `oa` (after h, x)	waʔ	uaq（零聲母 waq）		刷 shuaq、滑 huaq、刮 guaq
 tone	¯（ā）	44	1	陰平（清平）	西 si1
 tone	ˆ（â）	21	2	陽平（濁平）	秦 cin2

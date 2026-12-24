@@ -10,13 +10,19 @@
 
 The *Xiru Ermuzi* (西儒耳目資) is a Chinese phonological work in Roman script compiled by the Jesuit missionary Nicolas Trigault in the late Ming period. It records the initials, finals and tones of the Mandarin of its time and is an important source for the historical phonology of Modern Chinese. This scheme takes the phonological system recorded in that work as its object and, following the International Phonetic Alphabet transcription in UntPhesoca (phesoca), "AWs-343 *Xiru Ermuzi* phonology", reorganizes the original spellings into a complete and explicit pinyin scheme for phonological research, textual collation and data annotation.
 
+Scheme figures (overview and spelling rules):
+
+![Xiru Ermuzi Pinyin Scheme overview](images/scheme-overview.en.png)
+
+![Spelling rules](images/scheme-rules.en.png)
+
 Main features:
 
 1. 21 initials (including the zero initial) and 62 finals (45 open-syllable finals and 17 entering-tone finals).
 2. Five tones — yin-ping, yang-ping, shang, qu and ru — numbered 1, 2, 3, 4 and 5 respectively, placed at the end of the syllable.
 3. The entering tone is additionally marked with the coda `-q`, representing the glottal stop [ʔ].
-4. Spellings follow actual phonetic values rather than the Portuguese-influenced orthography of the source: source `oei` is written `uei`; final `ao` is written `au` (`iao` becomes `iau`, and so on).
-5. Zero-initial syllables with an i- or u-medial take `y` or `w` in the same way as Hanyu Pinyin; `yi` and `wu` are retained, the only exception being `yiuq` (玉, 欲), which contrasts with `yuq`; `yun`, `yué` and the like are never written `iun` or `iué`.
+4. Source `oei` is written `uei` in the pinyin column; final `ao` is written `au` (`iao` becomes `iau`, `yao` becomes `yau`, and so on).
+5. Zero-initial syllables with an i- or u-medial take `y` or `w` in the same way as Hanyu Pinyin; `yi` and `wu` are retained, the exception being `yiuq` (玉, 欲), which coexists with `yuq`; `yun`, `yué` and the like are never written `iun` or `iué`. The zero-initial form of `ium` is written `yung`: here the `u` of [juŋ] does not merge with `y` (`yu`) (as with `yiuq`/`yuq`), so it would theoretically be `yiung`, but since `yiung` and `yung` do not contrast, it is abbreviated to `yung`.
 
 ## 2. Tones
 
@@ -83,7 +89,7 @@ There are 62 finals: 45 open-syllable finals and 17 entering-tone finals. In the
 | `ien` | jɛn | ién（零聲母 yén） | 堅/見 gién、天 tién、年 nién、千 cién、連 lién、面 mién、賢 hién；延/言/顏/眼 yén |
 | `ium` | juŋ | iung（零聲母 yung） | 窮/傾 kiung；勇/擁 yung |
 | `u` | u | u（零聲母 wu） | 古 gu、扶 fu、無 vu、土 tu、路 lu；烏 wu |
-| `ui` / `uei` / `oei` | uj~wəj | ui／uei（零聲母 wei） | 水 shui、眉 mui；歸 guei、回 huei、危 nguei、悲 buei；為 wei |
+| `ui` / `uei` / `oei` | uj~wəj | ui／uei（零聲母 wei） | 水 shui、眉 mui；歸 guei、回 huei、危 nguei；為 wei |
 | `un` / `uen` / `en` (after v) / `oen` (after h) | un~wən | un／uen（零聲母 wen） | 存 cun、敦 dun；奔 buen、文/問 vuen、昆/困 kuen、分 fuen、門 muen；溫 wen |
 | `um` | uŋ | ung | 東 dung、通 tung、中 zhung、風 fung、夢 mung、龍/隴 lung |
 | `uai` / `oai` (source initials h, x) | waj | uai（零聲母 wai） | 懷 huai；乖 guai、快 kuai、外 wai |
@@ -93,24 +99,24 @@ There are 62 finals: 45 open-syllable finals and 17 entering-tone finals. In the
 | `uem` | wəŋ | ueng（零聲母 weng） | 肱 gueng、鞃 kueng、礦 gueng |
 | `uo` | wɔ | uo（零聲母 wo） | 火 huo、過 guo；渦 wo |
 | `uon` | wɔn | uon（零聲母 won） | 官/觀 guon、亂 luon、湍 tuon；剜 won |
-| `uen` (retroflex) / `oan` (after ʂ) | wɛn | uén（零聲母 wén） | 川 chuén、磚/轉 zhuén；栓 shuén |
+| `uen` (after ch, c͑h, x, j) / `oan` (after x) | wɛn | uén（零聲母 wén） | 川 chuén、磚/轉 zhuén；栓 shuén |
 | `iụ` | y | yu | 懼 gyu、去 kyu、漁/與/譽/雨 yu |
 | `iun` | yn | yun（gyun／kyun／yun） | 君 gyun、群 kyun、雲/運 yun |
 | `o` | ɔ | o | 多 do、破 po、坐 zo |
-| `en` (non-retroflex) | ən | en | 恩 ngen、根 gen、森 sen |
+| `en` (not after ch, c͑h, x, j, v) | ən | en | 恩 ngen、根 gen、森 sen |
 | `eu` | əw | eu | 喉/後 heu、浮 feu、州 zheu、走/奏 zeu、愁 ceu、口 keu、樓 leu、謀/戊/眸/畝 meu、壽/守/收/首 sheu、甌 ngeu |
 | `em` | əŋ | eng | 更 geng、爭 zheng、行 heng |
-| `e` (open syllable, retroflex) | ɛ | é | 者 zhé；遮/車/奢 zhé/ché/shé |
-| `en` / `ien` (retroflex) | ɛn | én | 纏 chén、然 rén |
+| `e` (open syllable; after ch, c͑h, x, j) | ɛ | é | 者 zhé；遮/車/奢 zhé/ché/shé |
+| `en` / `ien` (after ch, c͑h, x, j) | ɛn | én | 纏 chén、然 rén |
 | `iue` (open syllable) | ɥɛ | yué | 靴 hyué、瘸 kyué |
 | `iuen` | ɥɛn | yuén | 懸 hyuén、眷 gyuén、戀 lyuén、旋 syuén、圓/願 yuén |
-| `i` (retroflex) | ɨ | î | 智/芝 zhî、齒 chî、時/詩 shî |
-| `in` (retroflex) | ɪn | în | 陳 chîn、振 zhîn、身/神/森 shîn、人 rîn |
-| `im` (retroflex) | ɪŋ | îng | 正 zhîng、成/盛 chîng、盛 shîng |
+| `i` (after ch, c͑h, x, j) | ɨ | î | 智/芝 zhî、齒 chî、時/詩 shî |
+| `in` (after ch, c͑h, x, j) | ɨn | în | 陳 chîn、振 zhîn、身/神/森 shîn、人 rîn |
+| `im` (after ch, c͑h, x, j) | ɨŋ | îng | 正 zhîng、成/盛 chîng、盛 shîng |
 | `u̇` | ɯ | y | 自/紫 zy、次 cy、事 sy |
 | `ul` | ɯ˞ | yl | 二 yl |
-| `ụ` (retroflex) | ʉ | û | 主/燭 zhû、書 shû、如 rû |
-| `un` (retroflex) | ʊn | ûn | 唇 chûn |
+| `ụ` (after ch, c͑h, x, j) | ʉ | û | 主/燭 zhû、書 shû、如 rû |
+| `un` (after ch, c͑h, x, j) | ʊn | ûn | 唇 chûn |
 
 ### (b) Entering-tone finals
 
@@ -125,23 +131,23 @@ There are 62 finals: 45 open-syllable finals and 17 entering-tone finals. In the
 | `ue` (entering) / `uȯ` (after k) / `oe` (after h) | wɛʔ | uéq（零聲母 wéq） | 國 guéq；說/拙 shuéq；惑/獲 huéq |
 | `uo` (entering) | wɔʔ | uoq（零聲母 woq） | 斡 woq；活 huoq、郭 guoq |
 | `o` (entering) | ɔʔ | oq | 作 zoq、落 loq、索 soq、鶴/闔 hoq、濯 zhoq |
-| `ė` (entering, retroflex) | əʔ | eq | 日/入 req、十 sheq |
+| `ė` (entering; after ch, c͑h, x, j) | əʔ | eq | 日/入 req、十 sheq |
 | `iue` (entering) | ɥɛʔ | yuéq | 月 yuéq、決 gyuéq、血 hyuéq |
-| `iė` (entering, non-retroflex) | ɪʔ | iq（零聲母 yiq） | 急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq |
+| `iė` (entering; after other initials) | ɪʔ | iq（零聲母 yiq） | 急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq |
 | `iụ` (entering) | ʏʔ | yuq | 恤 syuq |
-| `ụ` (entering, retroflex) | ɵʔ | ûq | 出 chûq；「入」又音 rûq |
-| `ȯ` (entering) / `uȯ` (after Ø) / `u` (after ts, tsʰ) | ʊʔ | uq（零聲母 wuq） | 不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq |
-| `oe` (after f/v) / `u̇` (after s) / `u` (after ts, tsʰ) | ʊʔ~wəʔ | uq／ueq | 卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq |
+| `ụ` (entering; after ch, c͑h, x, j) | ɵʔ | ûq | 出 chûq；「入」又音 rûq |
+| `ȯ` (entering) / `uȯ` (zero initial) / `u` (after c̹, c̹͑) | ʊʔ | uq（零聲母 wuq） | 不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq |
+| `oe` (after f, v) / `u̇` (after s) / `u` (after c̹, c̹͑) | ʊʔ~wəʔ | uq／ueq | 卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq |
 | `ua` (entering) / `oa` (after h, x) | waʔ | uaq（零聲母 waq） | 刷 shuaq、滑 huaq、刮 guaq |
 
 ## 5. Orthographic Notes
 
-1. **Apical and central vowels**: `î` = [ɨ] (the `i` after retroflex initials), `în` = [ɪn], `îng` = [ɪŋ], `iq` = [ɪʔ]; `y` = [ɯ] (source `u̇`, as in 自 zy, 次 cy, 事 sy), `yl` = [ɯ˞] (二 yl); `û` = [ʉ] (retroflex `ụ`, as in 主 zhû, 書 shû, 如 rû), `ûn` = [ʊn] (唇 chûn), `ûq` = [ɵʔ] (出 chûq).
-2. **Vowel values**: `é` = [ɛ] (者 zhé, 纏 chén, 白 béq, 川 chuén), `e` = [ə] (恩 ngen, 更 geng, 喉 heu, 日 req); `o` = [ɔ]. The distinction between `é` and `e` follows actual sound values.
+1. **Apical and central vowels**: `î` = [ɨ] (`i` after ch, c͑h, x, j), `în` = [ɨn], `îng` = [ɨŋ], `iq` = [ɪʔ]; `y` = [ɯ] (`u̇`, as in 自 zy, 次 cy, 事 sy), `yl` = [ɯ˞] (二 yl); `û` = [ʉ] (`ụ` after ch, c͑h, x, j, as in 主 zhû, 書 shû, 如 rû), `ûn` = [ʊn] (唇 chûn), `ûq` = [ɵʔ] (出 chûq).
+2. **Vowel values**: `é` = [ɛ] (者 zhé, 纏 chén, 白 béq, 川 chuén), `e` = [ə] (恩 ngen, 更 geng, 喉 heu, 日 req); `o` = [ɔ]. `é` and `e` are distinct.
 3. **Final `au`**: source `ao` is written `au`, `iao` is written `iau`, `yao` is written `yau`, e.g. 報 bau, 刀 dau, 蕭 siau, 腰 yau.
-4. **Closed finals**: `ui` = [uj] (水 shui, 眉 mui); `uei` = [uei]–[wəj] (歸 guei, 回 huei, 危 nguei, 悲 buei). Source `oei` reflects Portuguese orthography and is written `uei` here according to actual pronunciation. `un` = [un] (存 cun, 敦 dun); `uen` = [uən]–[wən] (奔 buen, 文 vuen, 昆 kuen, 困 kuen, 分 fuen, 門 muen, 溫 wen); with zero initial it is written `wen`.
-5. **Zero initial**: i-medial finals begin with `y` and u-medial finals with `w`, e.g. `iéq` → `yéq`, `uan` → `wan`, `ua` → `wa`, `ueng` → `weng`, `ueq` → `weq`. `yi` (依) and `wu` (烏) are retained. The sole exception is `yiuq` (玉, 欲), which contrasts with `yuq`; `yun`, `yué`, `yuén`, `yuéq` are never written `iun`, `iué`.
-6. **Labials**: 非, 肥, 費 are written `fi` according to their actual pronunciation (not `fei` or `fuei`); 悲 is `buei`; 眉 is `mui` (the source also has `moei`, written `muei`).
+4. **Closed finals**: `ui` = [uj] (水 shui, 眉 mui); `uei` = [uj~wəj] (歸 guei, 回 huei, 危 nguei); source `oei` is written `uei` in the pinyin column. `un` = [un] (存 cun, 敦 dun); `uen` = [un~wən] (奔 buen, 文 vuen, 昆 kuen, 困 kuen, 分 fuen, 門 muen, 溫 wen); with zero initial it is written `wen`.
+5. **Zero initial**: i-medial finals begin with `y` and u-medial finals with `w`, e.g. `iéq` → `yéq`, `uan` → `wan`, `ua` → `wa`, `ueng` → `weng`, `ueq` → `weq`. `yi` (依) and `wu` (烏) are retained. The exception is `yiuq` (玉, 欲), which coexists with `yuq`; `yun`, `yué`, `yuén`, `yuéq` are never written `iun`, `iué`. The zero-initial form of `ium` is written `yung`: here the `u` of [juŋ] does not merge with `y` (`yu`) (as with `yiuq`/`yuq`), so it would theoretically be `yiung`, but since `yiung` and `yung` do not contrast, it is abbreviated to `yung`.
+6. **Labials**: 非, 肥, 費 are written `fi` (not `fei` or `fuei`); 眉 is `mui` (the source also has `moei`, written `muei`).
 7. **Entering tone**: the coda `-q` marks the glottal stop [ʔ], with tone number 5: 八 baq5, 國 guéq5, 月 yuéq5, 出 chûq5, 玉 yiuq5. The original pronunciation of 的 is `diq5` (the colloquial `di` is an open-syllable word and is not counted as the character's original reading).
 
 ## 6. Phoneme Correspondences
@@ -156,13 +162,14 @@ There are 62 finals: 45 open-syllable finals and 17 entering-tone finals. In the
 | Medial / zero initial | y / w | j~ɥ / w | 零聲母記號：夜 yé [j]、月 yuéq [ɥ]、為 wei [w] |
 | Medial / zero initial | i / u / yu | j / w / y~ɥ | 家 gia、光 guang、居 gyu |
 | Vowels | a / o / e / é | a / ɔ / ə / ɛ | 大 da、多 do、恩 ngen、者 zhé |
-| Vowels | i / î / u / û | i~ɪ / ɨ~ɪ / u~ʊ / ʉ~ɵ~ʊ | 西 si、智 zhî、古 gu、主 zhû、出 chûq |
+| Vowels | i / î / u / û | i / ɨ / u~ʊ / ʉ~ɵ~ʊ | 西 si、智 zhî、古 gu、主 zhû、出 chûq |
 | Vowels | y / yl / yu | ɯ / ɯ˞ / y | 自 zy、二 yl、漁 yu |
 | Codas | q / n / ng | ʔ / n / ŋ | 八 baq、三 san、東 dung |
 
 ## 7. Data File
 
 - `data/siqyin-pinyin-scheme.tsv`: tab-separated UTF-8 data of the initials, finals, tones and phoneme correspondences.
+- `images/`: localized figures in Chinese (Traditional), English and Japanese (`scheme-overview.*.png`, `scheme-rules.*.png`).
 
 ## 8. Acknowledgements
 

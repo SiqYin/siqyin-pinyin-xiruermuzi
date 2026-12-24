@@ -10,13 +10,19 @@
 
 『西儒耳目資』は、明末に来華した宣教師ニコラ・トリゴー（Nicolas Trigault、金尼閣）が編纂した、漢字音をローマ字で表記する音韻資料である。当時の官話の声母・韻母・声調を記録しており、近代漢語音韻の研究における重要な文献である。本方案は、この書に記された音韻体系を対象とし、UntPhesoca（phesoca）「AWs-343『西儒耳目資』音系」による国際音標文字（IPA）の転写に基づいて、原書の表記を体系的で対応関係の明示された拼音方案として整理したものであり、音韻研究、文献整理および資料への注記に資することを目的とする。
 
+方案例図（概要と表記規則）：
+
+![西儒耳目資拼音方案の概要](images/scheme-overview.ja.png)
+
+![表記規則](images/scheme-rules.ja.png)
+
 本方案の主な特徴は次のとおりである。
 
 1. 声母は21（ゼロ声母を含む）、韻母は62（舒声45、入声17）である。
 2. 声調は陰平・陽平・上声・去声・入声の五声で、それぞれ 1、2、3、4、5 の数字を音節の末尾に付して表す。
 3. 入声はさらに韻尾 `-q` によって声門閉鎖音 [ʔ] を示す。
-4. 原書のポルトガル語的正書法にとらわれず、実際の音価に従う。原書の `oei` は一律に `uei` とし、韻母 `ao` は一律に `au` とする（`iao` は `iau` とし、以下同様）。
-5. ゼロ声母の斉歯韻・合口韻は普通話漢語拼音と同様の原理で `y`、`w` で始める。`yi`、`wu` は保持し、唯一の例外は `yiuq`（玉・欲）で、これは `yuq` と対立させるためである。`yun`、`yué` などは `iun`、`iué` と書かない。
+4. 原書の `oei` は拼音列で `uei` とし、韻母 `ao` は `au` とする（`iao` は `iau`、`yao` は `yau`、以下同様）。
+5. ゼロ声母の斉歯韻・合口韻は普通話漢語拼音と同様の原理で `y`、`w` で始める。`yi`、`wu` は保持し、例外は `yiuq`（玉・欲）で、`yuq` と並存する。`yun`、`yué` などは `iun`、`iué` と書かない。`ium` のゼロ声母形は `yung` と書く：ここでは [juŋ] の `u` が `y`（`yu`）と混同されない（`yiuq`／`yuq` と同様）ため、理論上は `yiung` となるが、`yiung`／`yung` は対立しないので `yung` と簡略化する。
 
 ## 2. 声調
 
@@ -83,7 +89,7 @@
 | `ien` | jɛn | ién（零聲母 yén） | 堅/見 gién、天 tién、年 nién、千 cién、連 lién、面 mién、賢 hién；延/言/顏/眼 yén |
 | `ium` | juŋ | iung（零聲母 yung） | 窮/傾 kiung；勇/擁 yung |
 | `u` | u | u（零聲母 wu） | 古 gu、扶 fu、無 vu、土 tu、路 lu；烏 wu |
-| `ui`／`uei`／`oei` | uj~wəj | ui／uei（零聲母 wei） | 水 shui、眉 mui；歸 guei、回 huei、危 nguei、悲 buei；為 wei |
+| `ui`／`uei`／`oei` | uj~wəj | ui／uei（零聲母 wei） | 水 shui、眉 mui；歸 guei、回 huei、危 nguei；為 wei |
 | `un`／`uen`／`en`（v の後）／`oen`（h の後） | un~wən | un／uen（零聲母 wen） | 存 cun、敦 dun；奔 buen、文/問 vuen、昆/困 kuen、分 fuen、門 muen；溫 wen |
 | `um` | uŋ | ung | 東 dung、通 tung、中 zhung、風 fung、夢 mung、龍/隴 lung |
 | `uai`／`oai`（原表記の声母 h・x） | waj | uai（零聲母 wai） | 懷 huai；乖 guai、快 kuai、外 wai |
@@ -93,24 +99,24 @@
 | `uem` | wəŋ | ueng（零聲母 weng） | 肱 gueng、鞃 kueng、礦 gueng |
 | `uo` | wɔ | uo（零聲母 wo） | 火 huo、過 guo；渦 wo |
 | `uon` | wɔn | uon（零聲母 won） | 官/觀 guon、亂 luon、湍 tuon；剜 won |
-| `uen`（そり舌）／`oan`（ʂ の後） | wɛn | uén（零聲母 wén） | 川 chuén、磚/轉 zhuén；栓 shuén |
+| `uen`（ch・c͑h・x・j の後）／`oan`（x の後） | wɛn | uén（零聲母 wén） | 川 chuén、磚/轉 zhuén；栓 shuén |
 | `iụ` | y | yu | 懼 gyu、去 kyu、漁/與/譽/雨 yu |
 | `iun` | yn | yun（gyun／kyun／yun） | 君 gyun、群 kyun、雲/運 yun |
 | `o` | ɔ | o | 多 do、破 po、坐 zo |
-| `en`（そり舌以外） | ən | en | 恩 ngen、根 gen、森 sen |
+| `en`（ch・c͑h・x・j・v 以外） | ən | en | 恩 ngen、根 gen、森 sen |
 | `eu` | əw | eu | 喉/後 heu、浮 feu、州 zheu、走/奏 zeu、愁 ceu、口 keu、樓 leu、謀/戊/眸/畝 meu、壽/守/收/首 sheu、甌 ngeu |
 | `em` | əŋ | eng | 更 geng、爭 zheng、行 heng |
-| `e`（舒声・そり舌） | ɛ | é | 者 zhé；遮/車/奢 zhé/ché/shé |
-| `en`／`ien`（そり舌） | ɛn | én | 纏 chén、然 rén |
+| `e`（舒声；ch・c͑h・x・j の後） | ɛ | é | 者 zhé；遮/車/奢 zhé/ché/shé |
+| `en`／`ien`（ch・c͑h・x・j の後） | ɛn | én | 纏 chén、然 rén |
 | `iue`（舒声） | ɥɛ | yué | 靴 hyué、瘸 kyué |
 | `iuen` | ɥɛn | yuén | 懸 hyuén、眷 gyuén、戀 lyuén、旋 syuén、圓/願 yuén |
-| `i`（そり舌） | ɨ | î | 智/芝 zhî、齒 chî、時/詩 shî |
-| `in`（そり舌） | ɪn | în | 陳 chîn、振 zhîn、身/神/森 shîn、人 rîn |
-| `im`（そり舌） | ɪŋ | îng | 正 zhîng、成/盛 chîng、盛 shîng |
+| `i`（ch・c͑h・x・j の後） | ɨ | î | 智/芝 zhî、齒 chî、時/詩 shî |
+| `in`（ch・c͑h・x・j の後） | ɨn | în | 陳 chîn、振 zhîn、身/神/森 shîn、人 rîn |
+| `im`（ch・c͑h・x・j の後） | ɨŋ | îng | 正 zhîng、成/盛 chîng、盛 shîng |
 | `u̇` | ɯ | y | 自/紫 zy、次 cy、事 sy |
 | `ul` | ɯ˞ | yl | 二 yl |
-| `ụ`（そり舌） | ʉ | û | 主/燭 zhû、書 shû、如 rû |
-| `un`（そり舌） | ʊn | ûn | 唇 chûn |
+| `ụ`（ch・c͑h・x・j の後） | ʉ | û | 主/燭 zhû、書 shû、如 rû |
+| `un`（ch・c͑h・x・j の後） | ʊn | ûn | 唇 chûn |
 
 ### （2）入声
 
@@ -125,23 +131,23 @@
 | `ue`（入声）／`uȯ`（k の後）／`oe`（h の後） | wɛʔ | uéq（零聲母 wéq） | 國 guéq；說/拙 shuéq；惑/獲 huéq |
 | `uo`（入声） | wɔʔ | uoq（零聲母 woq） | 斡 woq；活 huoq、郭 guoq |
 | `o`（入声） | ɔʔ | oq | 作 zoq、落 loq、索 soq、鶴/闔 hoq、濯 zhoq |
-| `ė`（入声・そり舌） | əʔ | eq | 日/入 req、十 sheq |
+| `ė`（入声；ch・c͑h・x・j の後） | əʔ | eq | 日/入 req、十 sheq |
 | `iue`（入声） | ɥɛʔ | yuéq | 月 yuéq、決 gyuéq、血 hyuéq |
-| `iė`（入声・そり舌以外） | ɪʔ | iq（零聲母 yiq） | 急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq |
+| `iė`（入声；ch・c͑h・x・j・v 以外） | ɪʔ | iq（零聲母 yiq） | 急 giq、立 liq、跡 ziq；一 yiq；「的」本音 diq |
 | `iụ`（入声） | ʏʔ | yuq | 恤 syuq |
-| `ụ`（入声・そり舌） | ɵʔ | ûq | 出 chûq；「入」又音 rûq |
-| `ȯ`（入声）／`uȯ`（Ø の入声）／`u`（ts・tsʰ の入声） | ʊʔ | uq（零聲母 wuq） | 不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq |
-| `oe`（f・v の入声）／`u̇`（s の入声）／`u`（ts・tsʰ の入声） | ʊʔ~wəʔ | uq／ueq | 卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq |
-| `ua`（入声）／`oa`（h・x の入声） | waʔ | uaq（零聲母 waq） | 刷 shuaq、滑 huaq、刮 guaq |
+| `ụ`（入声；ch・c͑h・x・j の後） | ɵʔ | ûq | 出 chûq；「入」又音 rûq |
+| `ȯ`（入声）／`uȯ`（ゼロ声母）／`u`（c̹・c̹͑ の後） | ʊʔ | uq（零聲母 wuq） | 不 fuq、肅 suq、六 luq、木/穆 muq、竹/築 zhuq、骨 guq、肉 ruq、矗 chuq；屋/沃 wuq |
+| `oe`（f・v の入声）／`u̇`（s の後）／`u`（c̹・c̹͑ の後） | ʊʔ~wəʔ | uq／ueq | 卒 zuq、促 cuq；佛 fueq、物 vueq；率/帥/蟀 sueq |
+| `ua`（入声）／`oa`（h・x の後） | waʔ | uaq（零聲母 waq） | 刷 shuaq、滑 huaq、刮 guaq |
 
 ## 5. 表記規則
 
-1. **舌尖元音・央母音**：`î` は [ɨ]（そり舌声母の後の `i`）、`în` は [ɪn]、`îng` は [ɪŋ]、`iq` は [ɪʔ] を表す。`y` は [ɯ]（原書 `u̇`、自 zy・次 cy・事 sy）、`yl` は [ɯ˞]（二 yl）を表す。`û` は [ʉ]（そり舌の `ụ`、主 zhû・書 shû・如 rû）、`ûn` は [ʊn]（唇 chûn）、`ûq` は [ɵʔ]（出 chûq）を表す。
-2. **母音の音価**：`é` は [ɛ]（者 zhé・纏 chén・白 béq・川 chuén）、`e` は [ə]（恩 ngen・更 geng・喉 heu・日 req）、`o` は [ɔ] を表す。`é` と `e` の区別は実際の音価による。
+1. **舌尖元音・央母音**：`î` は [ɨ]（ch・c͑h・x・j の後の `i`）、`în` は [ɨn]、`îng` は [ɨŋ]、`iq` は [ɪʔ] を表す。`y` は [ɯ]（`u̇`、自 zy・次 cy・事 sy）、`yl` は [ɯ˞]（二 yl）を表す。`û` は [ʉ]（ch・c͑h・x・j の後の `ụ`、主 zhû・書 shû・如 rû）、`ûn` は [ʊn]（唇 chûn）、`ûq` は [ɵʔ]（出 chûq）を表す。
+2. **母音の音価**：`é` は [ɛ]（者 zhé・纏 chén・白 béq・川 chuén）、`e` は [ə]（恩 ngen・更 geng・喉 heu・日 req）、`o` は [ɔ] を表す。`é` と `e` は区別する。
 3. **韻母 `au`**：原書の `ao` 韻は一律に `au` とし、`iao` は `iau`、`yao` は `yau` とする（報 bau・刀 dau・蕭 siau・腰 yau）。
-4. **合口韻**：`ui` は [uj]（水 shui・眉 mui）、`uei` は [uei]～[wəj]（歸 guei・回 huei・危 nguei・悲 buei）を表す。原書の `oei` はポルトガル語的正書法の影響を受けたものであり、本方案では実際の音価に従って `uei` とする。`un` は [un]（存 cun・敦 dun）、`uen` は [uən]～[wən]（奔 buen・文 vuen・昆 kuen・困 kuen・分 fuen・門 muen・溫 wen）を表し、ゼロ声母では `wen` とする。
-5. **ゼロ声母**：斉歯韻は `y`、合口韻は `w` で始める（`iéq`→`yéq`、`uan`→`wan`、`ua`→`wa`、`ueng`→`weng`、`ueq`→`weq`）。`yi`（依）と `wu`（烏）は保持する。唯一の例外は `yiuq`（玉・欲）で、`yuq` と対立する。`yun`、`yué`、`yuén`、`yuéq` は決して `iun`、`iué` と書かない。
-6. **唇音**：非・肥・費は実際の音価に従って `fi` とする（`fei`、`fuei` としない）。悲は `buei`、眉は `mui` とする（原書には `moei` の読みもあり、`muei` となる）。
+4. **合口韻**：`ui` は [uj]（水 shui・眉 mui）、`uei` は [uj~wəj]（歸 guei・回 huei・危 nguei）を表す。原書の `oei` は拼音列で `uei` と書く。`un` は [un]（存 cun・敦 dun）、`uen` は [un~wən]（奔 buen・文 vuen・昆 kuen・困 kuen・分 fuen・門 muen・溫 wen）を表し、ゼロ声母では `wen` とする。
+5. **ゼロ声母**：斉歯韻は `y`、合口韻は `w` で始める（`iéq`→`yéq`、`uan`→`wan`、`ua`→`wa`、`ueng`→`weng`、`ueq`→`weq`）。`yi`（依）と `wu`（烏）は保持する。例外は `yiuq`（玉・欲）で、`yuq` と並存する。`yun`、`yué`、`yuén`、`yuéq` は `iun`、`iué` と書かない。`ium` のゼロ声母形は `yung` と書く：ここでは [juŋ] の `u` が `y`（`yu`）と混同されない（`yiuq`／`yuq` と同様）ため、理論上は `yiung` となるが、`yiung`／`yung` は対立しないので `yung` と簡略化する。
+6. **唇音**：非・肥・費は `fi` とする（`fei`、`fuei` としない）。眉は `mui` とする（原書には `moei` の読みもあり、`muei` となる）。
 7. **入声**：韻尾 `-q` は声門閉鎖音 [ʔ] を表し、声調番号は 5 とする（八 baq5・國 guéq5・月 yuéq5・出 chûq5・玉 yiuq5）。「的」の本音は `diq5` である（口語の `di` は舒声の語であり、本字の本音には含めない）。
 
 ## 6. 音素対応表
@@ -156,13 +162,14 @@
 | 介音／ゼロ声母 | y / w | j~ɥ / w | 零聲母記號：夜 yé [j]、月 yuéq [ɥ]、為 wei [w] |
 | 介音／ゼロ声母 | i / u / yu | j / w / y~ɥ | 家 gia、光 guang、居 gyu |
 | 韻母母音 | a / o / e / é | a / ɔ / ə / ɛ | 大 da、多 do、恩 ngen、者 zhé |
-| 韻母母音 | i / î / u / û | i~ɪ / ɨ~ɪ / u~ʊ / ʉ~ɵ~ʊ | 西 si、智 zhî、古 gu、主 zhû、出 chûq |
+| 韻母母音 | i / î / u / û | i / ɨ / u~ʊ / ʉ~ɵ~ʊ | 西 si、智 zhî、古 gu、主 zhû、出 chûq |
 | 韻母母音 | y / yl / yu | ɯ / ɯ˞ / y | 自 zy、二 yl、漁 yu |
 | 韻尾 | q / n / ng | ʔ / n / ŋ | 八 baq、三 san、東 dung |
 
 ## 7. データファイル
 
 - `data/siqyin-pinyin-scheme.tsv`：本方案の声母・韻母・声調・音素対応を収めた UTF-8 のタブ区切りデータ。
+- `images/`：中文（繁体）・English・日本語の例図（`scheme-overview.*.png`、`scheme-rules.*.png`）。
 
 ## 8. 謝辞
 
